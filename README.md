@@ -1,1 +1,1 @@
-# text-summarizer-CI-CD-practice-
+# text-summarizer for CI/CD practice
